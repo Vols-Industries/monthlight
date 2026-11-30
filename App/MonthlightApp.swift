@@ -37,6 +37,16 @@ struct EventEditor: UIViewControllerRepresentable {
     }
 }
 
+/// The public pages the App Store listing also links to.
+enum AppLinks {
+    static let privacy = URL(string: "https://vols-industries.github.io/light-apps/monthlight/privacy.html")!
+    static let support = URL(string: "https://vols-industries.github.io/light-apps/support.html#monthlight")!
+    static var version: String {
+        let info = Bundle.main.infoDictionary
+        return "\(info?["CFBundleShortVersionString"] as? String ?? "–") (\(info?["CFBundleVersion"] as? String ?? "–"))"
+    }
+}
+
 struct EditSelection: Identifiable {
     let id = UUID()
     let event: EKEvent
@@ -319,6 +329,11 @@ struct CalendarScreen: View {
                             }
                         }
                         Text("Accounts and shared calendars come from calendars already configured on this iPhone.").font(.footnote)
+                        Section("About") {
+                            Link("Privacy policy", destination: AppLinks.privacy)
+                            Link("Support", destination: AppLinks.support)
+                            LabeledContent("Version", value: AppLinks.version)
+                        }
                     }.navigationTitle("Settings")
                         .toolbar { Button("Done") { settings = false } }
                 }

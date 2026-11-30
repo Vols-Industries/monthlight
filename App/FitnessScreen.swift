@@ -16,6 +16,7 @@ struct FitnessScreen: View {
                             .frame(maxWidth: .infinity).padding(8)
                     }.buttonStyle(.borderedProminent).disabled(refreshing)
                     Text("Allow access to activity, steps, walking/running distance, workouts and heart rate. Missing or unshared data appears as —. Health data stays on your iPhone.").font(.footnote).foregroundStyle(.secondary)
+                    Link("Privacy policy", destination: AppLinks.privacy).font(.footnote)
                     Text("Add the widget: hold your Home Screen → Edit → Add Widget → Monthlight → Fitness dashboard.").font(.footnote).foregroundStyle(.secondary)
                     if refreshing { ProgressView("Updating Health data…") }
                     if !status.isEmpty { Text(status).font(.footnote).foregroundStyle(.secondary) }
