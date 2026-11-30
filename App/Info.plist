@@ -35,6 +35,8 @@
 	<string>Show your calendar events in Monthlight and its widgets, and let you edit events.</string>
 	<key>NSHealthShareUsageDescription</key>
 	<string>Read activity rings, steps, walking/running distance, workouts and heart rate to display your fitness dashboard and widgets. No health data is written or uploaded.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Monthlight never saves anything to Apple Health. It only reads your activity to show it in the app and its widgets.</string>
 	<key>NSRemindersFullAccessUsageDescription</key>
 	<string>Display your reminders and mark tasks complete from Monthlight or its widget.</string>
 	<key>UIBackgroundModes</key>
