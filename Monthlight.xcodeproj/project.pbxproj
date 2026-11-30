@@ -1,0 +1,621 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A2D67D608CFB8CD9190F238 /* DashboardData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64053A84819AC3953BD15F8C /* DashboardData.swift */; };
+		3D6DB9B88402FBA4C7DC5F2E /* MonthlightWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6DF6BA1FEBCA71D7F7EBC082 /* MonthlightWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		3E4E9FE9D0E0DE0796731D35 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A38270E995CBCE7ED567B107 /* PrivacyInfo.xcprivacy */; };
+		40BF67BD98F5F048EEA1A693 /* MonthWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = C974AEBE307896AE2D1069FA /* MonthWidget.swift */; };
+		4A22267E7A9513997F858695 /* CalendarData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97F3082839CF3E790BCC52F3 /* CalendarData.swift */; };
+		4E8F0B2509AC02DC52F5A33E /* MonthlightApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE16F29094C0683E766C4CD2 /* MonthlightApp.swift */; };
+		58971E5F399DB7E7A3890C25 /* CalendarBehaviorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCF0A61343643687E3D39913 /* CalendarBehaviorTests.swift */; };
+		6AC8B9E5DB0DDC2497651175 /* CalendarModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB964127B36A71A7B78836B2 /* CalendarModel.swift */; };
+		6E0DCB107774803CF37D074C /* FitnessWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14EA8E517DCAE0AAB59B838A /* FitnessWidget.swift */; };
+		75C2C399A5BC228647757B2D /* FitnessStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 854AC2AAD15902567A6530BB /* FitnessStore.swift */; };
+		8012ED98641A37960D8409A6 /* FitnessData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB0279971B7F42800478A294 /* FitnessData.swift */; };
+		90857288E7232FE6DCDF069A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6EF7C44636ABEE8BEB940D8E /* PrivacyInfo.xcprivacy */; };
+		90CD88757AD1EE932D1A7703 /* MonthGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF95B049EB8D7A53968C7B9E /* MonthGrid.swift */; };
+		A297C0331A180C5E7467A8B4 /* EventKitIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C8D2E36118B793F90B2C52A /* EventKitIntegrationTests.swift */; };
+		A97AE4DF73D145925990DC91 /* DashboardModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EDFBA8DF623EE40D78F8021 /* DashboardModel.swift */; };
+		AB583E7EEB735DFA4DD704A6 /* FitnessPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65AF6D7DDADD81EF605B3A2B /* FitnessPanel.swift */; };
+		AD3447FA3CC733D7A170CB45 /* FitnessData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB0279971B7F42800478A294 /* FitnessData.swift */; };
+		AF4166AB9CEE6C74312A66B9 /* FitnessTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D495FFF5A7B89FF123C665B5 /* FitnessTests.swift */; };
+		B868BA61B22813B14E595CBF /* CalendarData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97F3082839CF3E790BCC52F3 /* CalendarData.swift */; };
+		BB0D63577B808AD25C49C83A /* FitnessPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65AF6D7DDADD81EF605B3A2B /* FitnessPanel.swift */; };
+		C1913E5301AD406F2E9C933B /* RefreshService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC91DB6199ABD9E267A7E0B8 /* RefreshService.swift */; };
+		E0424AA30D968E5B4472E369 /* FitnessScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9B959D2B88327D4B34B373A /* FitnessScreen.swift */; };
+		E16AD4FA6EBE072F3CE20CBD /* DashboardData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64053A84819AC3953BD15F8C /* DashboardData.swift */; };
+		FE76EE1B67C4385EB2F02A88 /* MonthGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF95B049EB8D7A53968C7B9E /* MonthGrid.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		257B44DEC8C6E8EC56812067 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E76183CA0EC419188B65FEC3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 02089C4DCD2D848E178D8580;
+			remoteInfo = Monthlight;
+		};
+		3320109E969910DEE5EB8216 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E76183CA0EC419188B65FEC3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 617B5E9FD96FCE07E4175DC6;
+			remoteInfo = MonthlightWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9200A96123AD62F41E48E298 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				3D6DB9B88402FBA4C7DC5F2E /* MonthlightWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		080076C7C19EA99860ED6E6A /* Monthlight.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Monthlight.entitlements; sourceTree = "<group>"; };
+		14EA8E517DCAE0AAB59B838A /* FitnessWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessWidget.swift; sourceTree = "<group>"; };
+		64053A84819AC3953BD15F8C /* DashboardData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardData.swift; sourceTree = "<group>"; };
+		65AF6D7DDADD81EF605B3A2B /* FitnessPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessPanel.swift; sourceTree = "<group>"; };
+		6DCAFB3E17E9AB5DF8179FDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6DF6BA1FEBCA71D7F7EBC082 /* MonthlightWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MonthlightWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		6EF7C44636ABEE8BEB940D8E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		74B20CCB83FDF9FD657A9DCF /* Monthlight.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Monthlight.entitlements; sourceTree = "<group>"; };
+		854AC2AAD15902567A6530BB /* FitnessStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessStore.swift; sourceTree = "<group>"; };
+		8EDFBA8DF623EE40D78F8021 /* DashboardModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardModel.swift; sourceTree = "<group>"; };
+		97F3082839CF3E790BCC52F3 /* CalendarData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarData.swift; sourceTree = "<group>"; };
+		9C8D2E36118B793F90B2C52A /* EventKitIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventKitIntegrationTests.swift; sourceTree = "<group>"; };
+		A38270E995CBCE7ED567B107 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B1361CEB9C889AC1AD060933 /* MonthlightTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MonthlightTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B9B959D2B88327D4B34B373A /* FitnessScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessScreen.swift; sourceTree = "<group>"; };
+		BA2C95CDD8AC5928AC96F225 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BC91DB6199ABD9E267A7E0B8 /* RefreshService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RefreshService.swift; sourceTree = "<group>"; };
+		C974AEBE307896AE2D1069FA /* MonthWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthWidget.swift; sourceTree = "<group>"; };
+		CB964127B36A71A7B78836B2 /* CalendarModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarModel.swift; sourceTree = "<group>"; };
+		D495FFF5A7B89FF123C665B5 /* FitnessTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessTests.swift; sourceTree = "<group>"; };
+		E4B9D5E0B9FAA4B7CFB9DA02 /* Monthlight.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Monthlight.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE16F29094C0683E766C4CD2 /* MonthlightApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthlightApp.swift; sourceTree = "<group>"; };
+		FB0279971B7F42800478A294 /* FitnessData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessData.swift; sourceTree = "<group>"; };
+		FCF0A61343643687E3D39913 /* CalendarBehaviorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarBehaviorTests.swift; sourceTree = "<group>"; };
+		FF95B049EB8D7A53968C7B9E /* MonthGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthGrid.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2EB8D43C27F726B235C290D5 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				97F3082839CF3E790BCC52F3 /* CalendarData.swift */,
+				64053A84819AC3953BD15F8C /* DashboardData.swift */,
+				FB0279971B7F42800478A294 /* FitnessData.swift */,
+				65AF6D7DDADD81EF605B3A2B /* FitnessPanel.swift */,
+				FF95B049EB8D7A53968C7B9E /* MonthGrid.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		3B3D5BCD5702F55663D6A4B1 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				FCF0A61343643687E3D39913 /* CalendarBehaviorTests.swift */,
+				9C8D2E36118B793F90B2C52A /* EventKitIntegrationTests.swift */,
+				D495FFF5A7B89FF123C665B5 /* FitnessTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		AB3CF12E5CBD25DE929733A1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				CB964127B36A71A7B78836B2 /* CalendarModel.swift */,
+				8EDFBA8DF623EE40D78F8021 /* DashboardModel.swift */,
+				B9B959D2B88327D4B34B373A /* FitnessScreen.swift */,
+				854AC2AAD15902567A6530BB /* FitnessStore.swift */,
+				6DCAFB3E17E9AB5DF8179FDE /* Info.plist */,
+				080076C7C19EA99860ED6E6A /* Monthlight.entitlements */,
+				EE16F29094C0683E766C4CD2 /* MonthlightApp.swift */,
+				6EF7C44636ABEE8BEB940D8E /* PrivacyInfo.xcprivacy */,
+				BC91DB6199ABD9E267A7E0B8 /* RefreshService.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C83217297721CAF5D8D85EFD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E4B9D5E0B9FAA4B7CFB9DA02 /* Monthlight.app */,
+				B1361CEB9C889AC1AD060933 /* MonthlightTests.xctest */,
+				6DF6BA1FEBCA71D7F7EBC082 /* MonthlightWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CA74371B14022AEC5C651B23 = {
+			isa = PBXGroup;
+			children = (
+				AB3CF12E5CBD25DE929733A1 /* App */,
+				2EB8D43C27F726B235C290D5 /* Shared */,
+				3B3D5BCD5702F55663D6A4B1 /* Tests */,
+				F9C9A86E5A3683BEEC4C946F /* Widgets */,
+				C83217297721CAF5D8D85EFD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F9C9A86E5A3683BEEC4C946F /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				14EA8E517DCAE0AAB59B838A /* FitnessWidget.swift */,
+				BA2C95CDD8AC5928AC96F225 /* Info.plist */,
+				74B20CCB83FDF9FD657A9DCF /* Monthlight.entitlements */,
+				C974AEBE307896AE2D1069FA /* MonthWidget.swift */,
+				A38270E995CBCE7ED567B107 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		02089C4DCD2D848E178D8580 /* Monthlight */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8CD90C5B216258530AA94E66 /* Build configuration list for PBXNativeTarget "Monthlight" */;
+			buildPhases = (
+				CC8E422DEAA67DA706FE56D3 /* Sources */,
+				4D33D9F1A9F12860D7C0D70B /* Resources */,
+				9200A96123AD62F41E48E298 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CE6CD83E86A766CFD958FFF4 /* PBXTargetDependency */,
+			);
+			name = Monthlight;
+			packageProductDependencies = (
+			);
+			productName = Monthlight;
+			productReference = E4B9D5E0B9FAA4B7CFB9DA02 /* Monthlight.app */;
+			productType = "com.apple.product-type.application";
+		};
+		617B5E9FD96FCE07E4175DC6 /* MonthlightWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44E13E2487C2C1FBE05D9781 /* Build configuration list for PBXNativeTarget "MonthlightWidgets" */;
+			buildPhases = (
+				7E9E9F6ED8252D7415B80448 /* Sources */,
+				A3C027C1E1714851AB157310 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MonthlightWidgets;
+			packageProductDependencies = (
+			);
+			productName = MonthlightWidgets;
+			productReference = 6DF6BA1FEBCA71D7F7EBC082 /* MonthlightWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AC49B33758F287A25C0045C4 /* MonthlightTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E4C85B3FCF160B8A29DC04B8 /* Build configuration list for PBXNativeTarget "MonthlightTests" */;
+			buildPhases = (
+				574FB23B4290E15F3B685E49 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8854768D81887BBAFC898767 /* PBXTargetDependency */,
+			);
+			name = MonthlightTests;
+			packageProductDependencies = (
+			);
+			productName = MonthlightTests;
+			productReference = B1361CEB9C889AC1AD060933 /* MonthlightTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E76183CA0EC419188B65FEC3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					02089C4DCD2D848E178D8580 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					617B5E9FD96FCE07E4175DC6 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					AC49B33758F287A25C0045C4 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B58EC42F6A587C246C30E5A0 /* Build configuration list for PBXProject "Monthlight" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CA74371B14022AEC5C651B23;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C83217297721CAF5D8D85EFD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				02089C4DCD2D848E178D8580 /* Monthlight */,
+				617B5E9FD96FCE07E4175DC6 /* MonthlightWidgets */,
+				AC49B33758F287A25C0045C4 /* MonthlightTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4D33D9F1A9F12860D7C0D70B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90857288E7232FE6DCDF069A /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A3C027C1E1714851AB157310 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3E4E9FE9D0E0DE0796731D35 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		574FB23B4290E15F3B685E49 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				58971E5F399DB7E7A3890C25 /* CalendarBehaviorTests.swift in Sources */,
+				A297C0331A180C5E7467A8B4 /* EventKitIntegrationTests.swift in Sources */,
+				AF4166AB9CEE6C74312A66B9 /* FitnessTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E9E9F6ED8252D7415B80448 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B868BA61B22813B14E595CBF /* CalendarData.swift in Sources */,
+				E16AD4FA6EBE072F3CE20CBD /* DashboardData.swift in Sources */,
+				8012ED98641A37960D8409A6 /* FitnessData.swift in Sources */,
+				AB583E7EEB735DFA4DD704A6 /* FitnessPanel.swift in Sources */,
+				6E0DCB107774803CF37D074C /* FitnessWidget.swift in Sources */,
+				90CD88757AD1EE932D1A7703 /* MonthGrid.swift in Sources */,
+				40BF67BD98F5F048EEA1A693 /* MonthWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC8E422DEAA67DA706FE56D3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A22267E7A9513997F858695 /* CalendarData.swift in Sources */,
+				6AC8B9E5DB0DDC2497651175 /* CalendarModel.swift in Sources */,
+				0A2D67D608CFB8CD9190F238 /* DashboardData.swift in Sources */,
+				A97AE4DF73D145925990DC91 /* DashboardModel.swift in Sources */,
+				AD3447FA3CC733D7A170CB45 /* FitnessData.swift in Sources */,
+				BB0D63577B808AD25C49C83A /* FitnessPanel.swift in Sources */,
+				E0424AA30D968E5B4472E369 /* FitnessScreen.swift in Sources */,
+				75C2C399A5BC228647757B2D /* FitnessStore.swift in Sources */,
+				FE76EE1B67C4385EB2F02A88 /* MonthGrid.swift in Sources */,
+				4E8F0B2509AC02DC52F5A33E /* MonthlightApp.swift in Sources */,
+				C1913E5301AD406F2E9C933B /* RefreshService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8854768D81887BBAFC898767 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 02089C4DCD2D848E178D8580 /* Monthlight */;
+			targetProxy = 257B44DEC8C6E8EC56812067 /* PBXContainerItemProxy */;
+		};
+		CE6CD83E86A766CFD958FFF4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 617B5E9FD96FCE07E4175DC6 /* MonthlightWidgets */;
+			targetProxy = 3320109E969910DEE5EB8216 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		021252556DF5D6BD1BA0D83F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.monthlight.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Monthlight.app/Monthlight";
+			};
+			name = Release;
+		};
+		0BFD8E35F032D71C24A0921F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widgets/Monthlight.entitlements;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.monthlight.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		512EFF3A2FADEE6652B4E741 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Monthlight.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.monthlight;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		547EA8E690FFAEFF124EE727 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widgets/Monthlight.entitlements;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.monthlight.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6E18290DC3AED67C8FDD977E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.monthlight.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Monthlight.app/Monthlight";
+			};
+			name = Debug;
+		};
+		6FA395865E8BBC04D5A28FEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B16C4FF20BB49972948C05AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F36B06205112E314DA571C26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Monthlight.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.monthlight;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		44E13E2487C2C1FBE05D9781 /* Build configuration list for PBXNativeTarget "MonthlightWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				547EA8E690FFAEFF124EE727 /* Debug */,
+				0BFD8E35F032D71C24A0921F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8CD90C5B216258530AA94E66 /* Build configuration list for PBXNativeTarget "Monthlight" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				512EFF3A2FADEE6652B4E741 /* Debug */,
+				F36B06205112E314DA571C26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B58EC42F6A587C246C30E5A0 /* Build configuration list for PBXProject "Monthlight" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B16C4FF20BB49972948C05AC /* Debug */,
+				6FA395865E8BBC04D5A28FEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E4C85B3FCF160B8A29DC04B8 /* Build configuration list for PBXNativeTarget "MonthlightTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E18290DC3AED67C8FDD977E /* Debug */,
+				021252556DF5D6BD1BA0D83F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E76183CA0EC419188B65FEC3 /* Project object */;
+}
