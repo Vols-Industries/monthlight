@@ -132,7 +132,7 @@ enum RefreshError: LocalizedError {
 
 @MainActor final class BackgroundRefresh {
     static let shared = BackgroundRefresh()
-    static let identifier = "com.example.monthlight.refresh"
+    static let identifier = "industries.vols.monthlight.refresh"
     private let calendarModel = CalendarModel()
     private var observer: HKObserverQuery?
     private var changes: NSObjectProtocol?

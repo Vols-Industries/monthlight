@@ -8,7 +8,7 @@
 	<true/>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.com.example.monthlight</string>
+		<string>group.industries.vols.monthlight</string>
 	</array>
 </dict>
 </plist>

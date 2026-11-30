@@ -27,7 +27,7 @@ struct CalendarSnapshot: Codable {
 }
 
 enum SharedCalendar {
-    static let group = "group.com.example.monthlight"
+    static let group = "group.industries.vols.monthlight"
     static var defaults: UserDefaults { UserDefaults(suiteName: group)! }
     static func widgetMonth(reference: Date = .now) -> Date {
         let stored = defaults.double(forKey: "widgetMonth")
