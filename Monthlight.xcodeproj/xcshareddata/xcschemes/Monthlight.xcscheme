@@ -50,6 +50,17 @@
                ReferencedContainer = "container:Monthlight.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "C9C5C36E77B8766C9BD6537B"
+               BuildableName = "MonthlightUITests.xctest"
+               BlueprintName = "MonthlightUITests"
+               ReferencedContainer = "container:Monthlight.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
       <CommandLineArguments>
       </CommandLineArguments>

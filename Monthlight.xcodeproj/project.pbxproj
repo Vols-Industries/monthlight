@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		0A2D67D608CFB8CD9190F238 /* DashboardData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64053A84819AC3953BD15F8C /* DashboardData.swift */; };
+		31ECF0BABD5386EAA323E49D /* StoreScreenshots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56F769C867E3CFB20192793F /* StoreScreenshots.swift */; };
 		3D6DB9B88402FBA4C7DC5F2E /* MonthlightWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6DF6BA1FEBCA71D7F7EBC082 /* MonthlightWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		3E4E9FE9D0E0DE0796731D35 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A38270E995CBCE7ED567B107 /* PrivacyInfo.xcprivacy */; };
 		4043F9D1424A3D49D231C6B6 /* DemoDataSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5668ABF5C8A0E00873D3A0F /* DemoDataSeed.swift */; };
@@ -50,6 +51,13 @@
 			remoteGlobalIDString = 617B5E9FD96FCE07E4175DC6;
 			remoteInfo = MonthlightWidgets;
 		};
+		57CB5CFEF5DF6983E0FCFBE2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E76183CA0EC419188B65FEC3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 02089C4DCD2D848E178D8580;
+			remoteInfo = Monthlight;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -69,8 +77,10 @@
 /* Begin PBXFileReference section */
 		080076C7C19EA99860ED6E6A /* Monthlight.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Monthlight.entitlements; sourceTree = "<group>"; };
 		14EA8E517DCAE0AAB59B838A /* FitnessWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessWidget.swift; sourceTree = "<group>"; };
+		56F769C867E3CFB20192793F /* StoreScreenshots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreScreenshots.swift; sourceTree = "<group>"; };
 		64053A84819AC3953BD15F8C /* DashboardData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardData.swift; sourceTree = "<group>"; };
 		65AF6D7DDADD81EF605B3A2B /* FitnessPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessPanel.swift; sourceTree = "<group>"; };
+		67ABEFC7A834051277CDC2A7 /* MonthlightUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MonthlightUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		6DCAFB3E17E9AB5DF8179FDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		6DF6BA1FEBCA71D7F7EBC082 /* MonthlightWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MonthlightWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		6EF7C44636ABEE8BEB940D8E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -120,6 +130,14 @@
 			path = Tests;
 			sourceTree = "<group>";
 		};
+		A1D7F856E87BD53DBBD366B6 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				56F769C867E3CFB20192793F /* StoreScreenshots.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
 		AB3CF12E5CBD25DE929733A1 /* App */ = {
 			isa = PBXGroup;
 			children = (
@@ -142,6 +160,7 @@
 			children = (
 				E4B9D5E0B9FAA4B7CFB9DA02 /* Monthlight.app */,
 				B1361CEB9C889AC1AD060933 /* MonthlightTests.xctest */,
+				67ABEFC7A834051277CDC2A7 /* MonthlightUITests.xctest */,
 				6DF6BA1FEBCA71D7F7EBC082 /* MonthlightWidgets.appex */,
 			);
 			name = Products;
@@ -153,6 +172,7 @@
 				AB3CF12E5CBD25DE929733A1 /* App */,
 				2EB8D43C27F726B235C290D5 /* Shared */,
 				3B3D5BCD5702F55663D6A4B1 /* Tests */,
+				A1D7F856E87BD53DBBD366B6 /* UITests */,
 				F9C9A86E5A3683BEEC4C946F /* Widgets */,
 				C83217297721CAF5D8D85EFD /* Products */,
 			);
@@ -229,6 +249,24 @@
 			productReference = B1361CEB9C889AC1AD060933 /* MonthlightTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		C9C5C36E77B8766C9BD6537B /* MonthlightUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5672A72762176B7DADA36BBB /* Build configuration list for PBXNativeTarget "MonthlightUITests" */;
+			buildPhases = (
+				E11D6D9B53438AD0F13572CF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3A9E4E9EBFCE4F6B9ECF835F /* PBXTargetDependency */,
+			);
+			name = MonthlightUITests;
+			packageProductDependencies = (
+			);
+			productName = MonthlightUITests;
+			productReference = 67ABEFC7A834051277CDC2A7 /* MonthlightUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -250,6 +288,11 @@
 						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
 					};
+					C9C5C36E77B8766C9BD6537B = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						TestTargetID = 02089C4DCD2D848E178D8580;
+					};
 				};
 			};
 			buildConfigurationList = B58EC42F6A587C246C30E5A0 /* Build configuration list for PBXProject "Monthlight" */;
@@ -269,6 +312,7 @@
 				02089C4DCD2D848E178D8580 /* Monthlight */,
 				617B5E9FD96FCE07E4175DC6 /* MonthlightWidgets */,
 				AC49B33758F287A25C0045C4 /* MonthlightTests */,
+				C9C5C36E77B8766C9BD6537B /* MonthlightUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -337,9 +381,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E11D6D9B53438AD0F13572CF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				31ECF0BABD5386EAA323E49D /* StoreScreenshots.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		3A9E4E9EBFCE4F6B9ECF835F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 02089C4DCD2D848E178D8580 /* Monthlight */;
+			targetProxy = 57CB5CFEF5DF6983E0FCFBE2 /* PBXContainerItemProxy */;
+		};
 		8854768D81887BBAFC898767 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 02089C4DCD2D848E178D8580 /* Monthlight */;
@@ -388,6 +445,23 @@
 				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
+		};
+		14D3453E77C989C468DBDE4B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = industries.vols.monthlight.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Monthlight;
+			};
+			name = Debug;
 		};
 		512EFF3A2FADEE6652B4E741 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -567,6 +641,23 @@
 			};
 			name = Debug;
 		};
+		B212AB799D9A8217FEAF260D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = industries.vols.monthlight.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Monthlight;
+			};
+			name = Release;
+		};
 		F36B06205112E314DA571C26 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -592,6 +683,15 @@
 			buildConfigurations = (
 				547EA8E690FFAEFF124EE727 /* Debug */,
 				0BFD8E35F032D71C24A0921F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5672A72762176B7DADA36BBB /* Build configuration list for PBXNativeTarget "MonthlightUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				14D3453E77C989C468DBDE4B /* Debug */,
+				B212AB799D9A8217FEAF260D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

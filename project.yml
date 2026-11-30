@@ -48,10 +48,20 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: industries.vols.monthlight.tests
         GENERATE_INFOPLIST_FILE: YES
+  MonthlightUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: Monthlight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: industries.vols.monthlight.uitests
+        GENERATE_INFOPLIST_FILE: YES
 schemes:
   Monthlight:
     build:
       targets:
         Monthlight: all
     test:
-      targets: [MonthlightTests]
+      targets: [MonthlightTests, MonthlightUITests]
