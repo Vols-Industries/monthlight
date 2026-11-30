@@ -58,5 +58,6 @@ struct FitnessData: Codable {
     func save() throws {
         guard let file = Self.file else { throw CocoaError(.fileNoSuchFile) }
         try JSONEncoder().encode(self).write(to: file, options: [.atomic, .completeFileProtectionUntilFirstUserAuthentication])
+        try file.excludeFromBackup()
     }
 }

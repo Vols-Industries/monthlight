@@ -52,6 +52,7 @@ enum SharedCalendar {
     static func write(_ snapshot: CalendarSnapshot) throws {
         guard let file else { throw CocoaError(.fileNoSuchFile) }
         try JSONEncoder().encode(snapshot).write(to: file, options: [.atomic, .completeFileProtectionUntilFirstUserAuthentication])
+        try file.excludeFromBackup()
     }
     static func days(in month: Date, calendar: Calendar = calendar) -> [Date] {
         let start = calendar.dateInterval(of: .month, for: month)!.start
@@ -62,6 +63,18 @@ enum SharedCalendar {
     }
     static func link(for date: Date) -> URL {
         URL(string: "monthlight://day?time=\(date.timeIntervalSince1970)")!
+    }
+}
+
+extension URL {
+    /// The widget snapshots are caches of calendar, reminder and Health data, rebuilt on every refresh. They
+    /// stay out of iCloud and computer backups: Health data must never reach iCloud. An atomic write replaces
+    /// the file, and the flag with it, so it is set again after every write.
+    func excludeFromBackup() throws {
+        var url = self
+        var values = URLResourceValues()
+        values.isExcludedFromBackup = true
+        try url.setResourceValues(values)
     }
 }
 

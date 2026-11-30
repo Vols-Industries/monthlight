@@ -45,6 +45,18 @@ final class FitnessTests: XCTestCase {
         XCTAssertNil(decoded.heartRate)
         XCTAssertFalse(decoded.isToday())
     }
+    func testWidgetSnapshotsStayOutOfBackups() throws {
+        // Saved twice: the atomic write replaces the file, so the flag must be set again each time.
+        let fitness = FitnessData()
+        try fitness.save(); try fitness.save()
+        let dashboard = DashboardData.read()
+        try dashboard.save()
+        try SharedCalendar.write(SharedCalendar.read())
+        for file in [FitnessData.file, DashboardData.file, SharedCalendar.file] {
+            let url = try XCTUnwrap(file)
+            XCTAssertEqual(try url.resourceValues(forKeys: [.isExcludedFromBackupKey]).isExcludedFromBackup, true, url.lastPathComponent)
+        }
+    }
     @MainActor func testPermissionsIncludeFitnessButExcludeSleep() {
         XCTAssertTrue(FitnessStore.readTypes.contains(HKObjectType.activitySummaryType()))
         XCTAssertTrue(FitnessStore.readTypes.contains(HKObjectType.workoutType()))
