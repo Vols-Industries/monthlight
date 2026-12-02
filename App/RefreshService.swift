@@ -11,11 +11,22 @@ import UIKit
     let health = HKHealthStore()
     private var reminderRevision = 0
     private var stepRevision = 0
+    private var remindersGrantedThisRun = false
+
+    /// Whether the Reminders may be read. After the person allows them, EventKit keeps answering
+    /// `.notDetermined` to the process that asked until the next launch (iOS 27), which left the To do
+    /// section on "Connect Apple Reminders". So the answer to the request counts for this run.
+    var remindersAllowed: Bool {
+        remindersGrantedThisRun || EKEventStore.authorizationStatus(for: .reminder) == .fullAccess
+    }
+    func requestReminders() async throws {
+        remindersGrantedThisRun = try await reminders.requestFullAccessToReminders()
+    }
 
     func refreshReminders() async throws {
         reminderRevision += 1
         let revision = reminderRevision
-        guard EKEventStore.authorizationStatus(for: .reminder) == .fullAccess else {
+        guard remindersAllowed else {
             var snapshot = DashboardData.read()
             snapshot.remindersAuthorized = false; snapshot.tasks = []
             try save(snapshot); return
@@ -39,7 +50,7 @@ import UIKit
         try Task.checkCancellation()
         guard revision == reminderRevision else { return }
         var snapshot = DashboardData.read()
-        snapshot.remindersAuthorized = EKEventStore.authorizationStatus(for: .reminder) == .fullAccess
+        snapshot.remindersAuthorized = remindersAllowed
         snapshot.tasks = snapshot.remindersAuthorized ? result.map { reminder in
             TaskItem(id: reminder.calendarItemIdentifier, title: reminder.title ?? "Untitled", due: reminder.dueDateComponents.flatMap {
                 ($0.calendar ?? Calendar.current).date(from: $0)
@@ -56,7 +67,7 @@ import UIKit
     }
 
     func completeReminder(id: String, completed: Bool = true) async throws {
-        guard EKEventStore.authorizationStatus(for: .reminder) == .fullAccess else { throw RefreshError.permission }
+        guard remindersAllowed else { throw RefreshError.permission }
         guard let reminder = reminders.calendarItem(withIdentifier: id) as? EKReminder else { throw RefreshError.missing }
         guard Self.isToDoList(reminder.calendar.title) else { throw RefreshError.missing }
         guard reminder.calendar.allowsContentModifications else { throw RefreshError.readOnly }

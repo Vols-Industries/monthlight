@@ -55,6 +55,8 @@ HealthKit ─► FitnessStore ───┘   the App Group       └──► Fi
   data must never reach iCloud.
 - Refresh paths: opening the app, pull to refresh, `EKEventStoreChanged` (debounced), `BGAppRefreshTask`
   (every 30 minutes, an hour in Low Power Mode), and HealthKit background delivery (hourly).
+- After the person allows the Reminders, EventKit keeps answering `.notDetermined` to the process that asked
+  until the next launch, so the answer to the request counts for that run (`DashboardRefresh.remindersAllowed`).
 - Revision counters drop a slow read that finishes after a newer write, so completing a reminder in the
   widget can't be undone by a refresh that started before it.
 
@@ -89,6 +91,15 @@ Calendar behaviour (month grid, routes, widget links, sorting), EventKit integra
 calendar store (the two grants above), fitness summaries and progress maths, and the backup exclusion of the
 widget snapshots.
 
+**First run.** `UITests/FirstRunTests` allows the calendars and the Reminders on a fresh install and checks
+that each shows at once; it is skipped unless asked for:
+
+```sh
+xcrun simctl uninstall booted industries.vols.monthlight
+TEST_RUNNER_FIRST_RUN=1 xcodebuild test -project Monthlight.xcodeproj -scheme Monthlight \
+  -destination 'platform=iOS Simulator,name=iPhone 18 Pro' -only-testing:MonthlightUITests/FirstRunTests
+```
+
 **Screenshots.** The App Store screenshots come from a UI test that is skipped unless asked for, after a demo
 month is seeded into the simulator:
 
@@ -106,7 +117,7 @@ App/        the app: screens, CalendarModel, DashboardModel, FitnessStore, Refre
 Shared/     compiled into both the app and the widgets: snapshots, MonthGrid, FitnessPanel, intents
 Widgets/    the widget extension: MonthWidget, FitnessWidget
 Tests/      unit and EventKit integration tests, the demo-month seed
-UITests/    the store screenshots
+UITests/    the first run, the store screenshots, the App Review recording flow
 media/      README pictures
 tools/      icon.swift
 project.yml

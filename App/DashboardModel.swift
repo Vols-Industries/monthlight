@@ -20,7 +20,7 @@ import WidgetKit
         } catch { status = error.localizedDescription }
     }
     func connectReminders() async {
-        do { _ = try await DashboardRefresh.shared.reminders.requestFullAccessToReminders(); refreshReminders() }
+        do { try await DashboardRefresh.shared.requestReminders(); refreshReminders() }
         catch { status = error.localizedDescription }
     }
     func refreshSteps() {

@@ -148,7 +148,7 @@ struct ReminderNoteView: View {
         }
         .navigationTitle("Reminder").navigationBarTitleDisplayMode(.inline)
         .onAppear {
-            if EKEventStore.authorizationStatus(for: .reminder) == .fullAccess {
+            if DashboardRefresh.shared.remindersAllowed {
                 reminder = DashboardRefresh.shared.reminders.calendarItem(withIdentifier: identifier) as? EKReminder
             }
         }

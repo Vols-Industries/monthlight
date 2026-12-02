@@ -34,6 +34,7 @@
 		C1913E5301AD406F2E9C933B /* RefreshService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC91DB6199ABD9E267A7E0B8 /* RefreshService.swift */; };
 		E0424AA30D968E5B4472E369 /* FitnessScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9B959D2B88327D4B34B373A /* FitnessScreen.swift */; };
 		E16AD4FA6EBE072F3CE20CBD /* DashboardData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64053A84819AC3953BD15F8C /* DashboardData.swift */; };
+		FC06F93475FF3C6B35B12489 /* FirstRunTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71EF1861C572325AD5FC2851 /* FirstRunTests.swift */; };
 		FDE5107E317D337B19DC8925 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C5C8CC2CFD9757CEBC48DCAC /* Assets.xcassets */; };
 		FE76EE1B67C4385EB2F02A88 /* MonthGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF95B049EB8D7A53968C7B9E /* MonthGrid.swift */; };
 /* End PBXBuildFile section */
@@ -87,6 +88,7 @@
 		6DCAFB3E17E9AB5DF8179FDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		6DF6BA1FEBCA71D7F7EBC082 /* MonthlightWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MonthlightWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		6EF7C44636ABEE8BEB940D8E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		71EF1861C572325AD5FC2851 /* FirstRunTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstRunTests.swift; sourceTree = "<group>"; };
 		74B20CCB83FDF9FD657A9DCF /* Monthlight.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Monthlight.entitlements; sourceTree = "<group>"; };
 		854AC2AAD15902567A6530BB /* FitnessStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessStore.swift; sourceTree = "<group>"; };
 		8EDFBA8DF623EE40D78F8021 /* DashboardModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardModel.swift; sourceTree = "<group>"; };
@@ -138,6 +140,7 @@
 		A1D7F856E87BD53DBBD366B6 /* UITests */ = {
 			isa = PBXGroup;
 			children = (
+				71EF1861C572325AD5FC2851 /* FirstRunTests.swift */,
 				B0D6EE0A68A9758ABF3F65B7 /* ReviewRecording.swift */,
 				56F769C867E3CFB20192793F /* StoreScreenshots.swift */,
 			);
@@ -392,6 +395,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FC06F93475FF3C6B35B12489 /* FirstRunTests.swift in Sources */,
 				83650AB3158F52B79521ADF1 /* ReviewRecording.swift in Sources */,
 				31ECF0BABD5386EAA323E49D /* StoreScreenshots.swift in Sources */,
 			);
