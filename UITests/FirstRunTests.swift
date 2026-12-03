@@ -31,8 +31,9 @@ final class FirstRunTests: XCTestCase {
     }
 
     /// Allowing the calendars, then the Reminders, must each show at once, without a relaunch. EventKit keeps
-    /// answering `.notDetermined` for the Reminders to the process that asked (see
-    /// `DashboardRefresh.remindersAllowed`), which once left the To do section on "Connect Apple Reminders".
+    /// answering `.notDetermined` to the process that asked (see `DashboardRefresh.remindersAllowed` and
+    /// `CalendarModel.allowed`), which once left the To do section on "Connect Apple Reminders" and, on a real
+    /// iPhone, the month on "Connect your calendars".
     func testAllowingCalendarsAndRemindersShowsAtOnce() {
         let app = XCUIApplication(); app.launch()
         // An alert left on screen by an earlier run would be dismissed by XCUITest with "Don't Allow".

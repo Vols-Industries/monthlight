@@ -30,12 +30,17 @@ import WidgetKit
         get { Set(SharedCalendar.defaults.stringArray(forKey: "hiddenCalendars") ?? []) }
         set { SharedCalendar.defaults.set(Array(newValue), forKey: "hiddenCalendars") }
     }
+    private var grantedThisRun = false
+    /// Whether the calendars may be read. After the person allows them, EventKit can keep answering
+    /// `.notDetermined` to the process that asked until the next launch (seen on an iPhone with iOS 27.2),
+    /// which left the month on "Connect your calendars". So the answer to the request counts for this run.
+    var allowed: Bool { grantedThisRun || EKEventStore.authorizationStatus(for: .event) == .fullAccess }
     func connect() async {
-        do { _ = try await store.requestFullAccessToEvents(); refresh() }
+        do { grantedThisRun = try await store.requestFullAccessToEvents(); refresh() }
         catch { self.error = error.localizedDescription }
     }
     func refresh(around date: Date = .now) {
-        authorized = EKEventStore.authorizationStatus(for: .event) == .fullAccess
+        authorized = allowed
         guard authorized else {
             events = []; items = []; calendars = []
             publish(.empty)

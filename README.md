@@ -55,8 +55,9 @@ HealthKit ─► FitnessStore ───┘   the App Group       └──► Fi
   data must never reach iCloud.
 - Refresh paths: opening the app, pull to refresh, `EKEventStoreChanged` (debounced), `BGAppRefreshTask`
   (every 30 minutes, an hour in Low Power Mode), and HealthKit background delivery (hourly).
-- After the person allows the Reminders, EventKit keeps answering `.notDetermined` to the process that asked
-  until the next launch, so the answer to the request counts for that run (`DashboardRefresh.remindersAllowed`).
+- After the person allows the Reminders or the calendars, EventKit can keep answering `.notDetermined` to the
+  process that asked until the next launch (the calendars only on a real iPhone, not in the simulator), so the
+  answer to the request counts for that run (`DashboardRefresh.remindersAllowed`, `CalendarModel.allowed`).
 - Revision counters drop a slow read that finishes after a newer write, so completing a reminder in the
   widget can't be undone by a refresh that started before it.
 
