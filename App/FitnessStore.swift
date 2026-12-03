@@ -2,6 +2,12 @@ import Foundation
 import HealthKit
 import WidgetKit
 
+extension Error {
+    /// HealthKit answers a statistics query over no samples (no steps yet today, or a phone with no Health
+    /// data at all) with this error, not with an empty result. It means "nothing to show", not a failure.
+    var isNoHealthData: Bool { (self as? HKError)?.code == .errorNoData }
+}
+
 @MainActor final class FitnessStore {
     static let shared = FitnessStore()
     private let health = HKHealthStore()
@@ -59,8 +65,9 @@ import WidgetKit
         let steps = HKObjectType.quantityType(forIdentifier: .stepCount)!
         result.steps = try await withCheckedThrowingContinuation { continuation in
             health.execute(HKStatisticsQuery(quantityType: steps, quantitySamplePredicate: today, options: .cumulativeSum) { _, statistics, error in
-                if let error { continuation.resume(throwing: error) }
-                else {
+                if let error {
+                    if error.isNoHealthData { continuation.resume(returning: nil) } else { continuation.resume(throwing: error) }
+                } else {
                     let count = statistics?.sumQuantity()?.doubleValue(for: .count())
                     continuation.resume(returning: count.flatMap { $0.isFinite && $0 >= 0 && $0 < Double(Int.max) ? Int($0.rounded()) : nil })
                 }

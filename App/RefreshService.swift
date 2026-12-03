@@ -107,8 +107,9 @@ import UIKit
         let predicate = HKQuery.predicateForSamples(withStart: Calendar.current.startOfDay(for: now), end: now, options: .strictStartDate)
         let count: Double? = try await withCheckedThrowingContinuation { continuation in
             let query = HKStatisticsQuery(quantityType: type, quantitySamplePredicate: predicate, options: .cumulativeSum) { _, result, error in
-                if let error { continuation.resume(throwing: error) }
-                else { continuation.resume(returning: result?.sumQuantity()?.doubleValue(for: .count())) }
+                if let error {
+                    if error.isNoHealthData { continuation.resume(returning: nil) } else { continuation.resume(throwing: error) }
+                } else { continuation.resume(returning: result?.sumQuantity()?.doubleValue(for: .count())) }
             }
             health.execute(query)
         }

@@ -66,3 +66,12 @@ final class FitnessTests: XCTestCase {
         XCTAssertFalse(FitnessStore.readTypes.contains(HKObjectType.categoryType(forIdentifier: .sleepAnalysis)!))
     }
 }
+
+final class NoHealthDataTests: XCTestCase {
+    /// A day without steps, or a phone without Health data, is "nothing to show", not a failed refresh.
+    func testNoDataIsNotAFailure() {
+        XCTAssertTrue(HKError(.errorNoData).isNoHealthData)
+        XCTAssertFalse(HKError(.errorDatabaseInaccessible).isNoHealthData)
+        XCTAssertFalse(CancellationError().isNoHealthData)
+    }
+}

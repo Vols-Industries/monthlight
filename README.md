@@ -58,6 +58,8 @@ HealthKit ─► FitnessStore ───┘   the App Group       └──► Fi
 - After the person allows the Reminders or the calendars, EventKit can keep answering `.notDetermined` to the
   process that asked until the next launch (the calendars only on a real iPhone, not in the simulator), so the
   answer to the request counts for that run (`DashboardRefresh.remindersAllowed`, `CalendarModel.allowed`).
+- HealthKit answers a statistics query over no samples (no steps yet today, a phone without Health data) with
+  the error `errorNoData`; that counts as "nothing to show", not as a failed refresh (`Error.isNoHealthData`).
 - Revision counters drop a slow read that finishes after a newer write, so completing a reminder in the
   widget can't be undone by a refresh that started before it.
 
